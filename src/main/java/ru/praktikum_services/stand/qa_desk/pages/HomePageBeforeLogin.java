@@ -9,15 +9,14 @@ import static ru.praktikum_services.stand.qa_desk.constants.Url.HOST;
 
 public class HomePageBeforeLogin extends BasePage {
 
-    private final SelenideElement loginRegisterButton = $(LOGIN_REGISTER_BUTTON_XPATH);
+    private final SelenideElement loginRegisterButton = $x(LOGIN_REGISTER_BUTTON_XPATH);
     private final SelenideElement profileButton = $(PROFILE_BUTTON_SELECTOR);
     private final SelenideElement username = $(USERNAME_SELECTOR);
-    private final SelenideElement logoutButton = $(LOGOUT_BUTTON_XPATH);
+    private final SelenideElement logoutButton = $x(LOGOUT_BUTTON_XPATH);
 
 //    @Override
-//    public HomePageBeforeLogin openPage() {
+//    public void openPage() {
 //        open(HOST);
-//        return this;
 //    }
 
     public LoginPage clickLoginRegisterButton() {

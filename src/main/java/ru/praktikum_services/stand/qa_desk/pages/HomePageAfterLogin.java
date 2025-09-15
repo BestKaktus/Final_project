@@ -11,16 +11,16 @@ public class HomePageAfterLogin extends BasePage {
 
     private final SelenideElement profileButton = $(PROFILE_BUTTON_SELECTOR);
     private final SelenideElement username = $(USERNAME_SELECTOR);
-    private final SelenideElement logoutButton = $(LOGOUT_BUTTON_XPATH);
-    private final SelenideElement createAdButton = $(CREATE_AD_BUTTON_XPATH);
+    private final SelenideElement logoutButton = $x(LOGOUT_BUTTON_XPATH);
+    private final SelenideElement createAdButton = $x(CREATE_AD_BUTTON_XPATH);
 
     CreateAdPage createAdPage = page(CreateAdPage.class);
     ProfilePage profilePage = page(ProfilePage.class);
+    RegistrationPage registrationPage = page(RegistrationPage.class);
 
 //    @Override
-//    public HomePageAfterLogin openPage() {
+//    public void openPage() {
 //        open(HOST);
-//        return this;
 //    }
 
     public String getUsername() {
@@ -35,6 +35,11 @@ public class HomePageAfterLogin extends BasePage {
     public CreateAdPage clickCreateAdButton() {
         createAdButton.click();
         return createAdPage;
+    }
+
+    public RegistrationPage clickLogoutButton() {
+        logoutButton.click();
+        return registrationPage;
     }
 
     public boolean isAuthorized() {

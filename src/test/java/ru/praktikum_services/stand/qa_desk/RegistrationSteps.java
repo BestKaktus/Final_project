@@ -53,6 +53,7 @@ public class RegistrationSteps {
 
     @When("Registers with already existing data")
     public void registerWithExistingData() {
+        context.homePageAfterLogin.clickLogoutButton();
         context.registrationPage.registerExistingUser(context.userRegisterData);
     }
 
